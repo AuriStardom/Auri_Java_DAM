@@ -54,12 +54,12 @@ public class Pila_Ejercicio_ArrayList {
     
     public static int menu (Scanner sc) {
         
-        System.out.println("Selecciona una opción (1-4) o 0 para salir:");
+        System.out.println("Selecciona una opcion (1-4) o 0 para salir:");
         System.out.println();
         System.out.println("1.- Apilar");
         System.out.println("2.- Desaplilar");
         System.out.println("3.- Mostrar Primero");
-        System.out.println("4.- Mostrar Último");
+        System.out.println("4.- Mostrar Ultimo");
         System.out.println("-------------------");
         
         int opc = sc.nextInt();
